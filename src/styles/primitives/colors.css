@@ -14,7 +14,7 @@
  * tema ou classe usa ainda (sem ele, cores não usadas somem do CSS final).
  */
 @theme static {
-  /* Gamers Guild */
+  /* Gamers Guild: gerada no Kigen a partir de #3b1980 (degrau 800) */
   --color-persian-indigo-50: #f1effd;
   --color-persian-indigo-100: #ded7f9;
   --color-persian-indigo-200: #c0b3f5;
